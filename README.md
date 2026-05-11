@@ -5,7 +5,7 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 ## Get started
 0. Create Project
    ```bash
-   npx create-expo-app@latest
+   npx create-expo-app@latest app-name
    ```
 
 
