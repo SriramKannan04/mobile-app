@@ -3,8 +3,10 @@
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
-0. Create App
-   npx create-expo-app@latest project-name
+0. Create Project
+   ```bash
+   npx create-expo-app@latest
+   ```
 
 
 1. Install dependencies
